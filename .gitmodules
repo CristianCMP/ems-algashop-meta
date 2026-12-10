@@ -49,3 +49,7 @@
 	path = microservices/notifications
 	url = https://github.com/CristianCMP/ems-algashop-notifications.git
 	branch = main
+[submodule "microservices/insights"]
+	path = microservices/insights
+	url = https://github.com/CristianCMP/ems-algashop-insights.git
+	branch = main
